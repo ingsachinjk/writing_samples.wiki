@@ -3,7 +3,7 @@
 Read time: 5-8 minutes
 
 # What is osTicket System
-<img src="[logo.png](https://github.com/ingsachinjk/writing_samples/blob/main/logo.png)" width="50" height="50">osTicket is a popular open source support ticket system that enables easy integration of inquiries created via email, phone, and web-based forms into a simple, user-friendly multi-user web interface. With osTicket, you can efficiently manage, organize, and archive all your support requests and responses in one place, providing your customers with the accountability and responsiveness they deserve.
+<img src="[logo.png](https://github.com/ingsachinjk/writing_samples/blob/main/logo.png)" width="150" height="150">osTicket is a popular open source support ticket system that enables easy integration of inquiries created via email, phone, and web-based forms into a simple, user-friendly multi-user web interface. With osTicket, you can efficiently manage, organize, and archive all your support requests and responses in one place, providing your customers with the accountability and responsiveness they deserve.
 
 
 
