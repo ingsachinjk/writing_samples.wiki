@@ -1,7 +1,7 @@
 > **_Disclaimer:_** _This is example software documentation and help content on GitHub Wiki for Sachin Kumar's technical writing portfolio. Sachin Kumar is not affiliated with OS Ticket System in any way. This is for example purposes only. Content in this guide may be incorrect or outdated as of April 21, 2023._
 
 Read time: 3-4 minutes
-!(https://github.com/ingsachinjk/writing_samples/blob/main/logo.png)
+![](https://github.com/ingsachinjk/writing_samples/blob/main/logo.png)
 
 # 1. Introduction
 osTicket is a popular open-source ticketing system to help businesses manage customet support requests efficiently.This document describes the functional requirements of the OsTicket system, its features, and its capabilities.
