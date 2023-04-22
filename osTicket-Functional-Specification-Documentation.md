@@ -3,7 +3,9 @@
 Read time: 3-4 minutes
 
 
-![](https://github.com/ingsachinjk/writing_samples/blob/main/logo.png)
+<p align="center">
+  <img width="176" height="86" src="https://github.com/ingsachinjk/writing_samples/blob/main/logo.png">
+</p>
 
 # 1. Introduction
 osTicket is a popular open-source ticketing system to help businesses manage customet support requests efficiently.This document describes the functional requirements of the OsTicket system, its features, and its capabilities.
