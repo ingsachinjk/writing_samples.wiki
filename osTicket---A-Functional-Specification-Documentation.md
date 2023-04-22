@@ -66,3 +66,6 @@ The system should be available 24/7 to ensure that customers can submit support 
 
 # 6.Conclusion
 The OsTicket system is an efficient and effective way for organizations to manage customer support requests. With its comprehensive features and capabilities, the system provides a streamlined approach to handling support requests and ensuring customer satisfaction.
+
+### Mail for further queries
+[ing.sachinjk@web.de](mailto:ing.sachinbjk@web.de)
